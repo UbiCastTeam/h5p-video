@@ -27,6 +27,9 @@
       "path": "scripts/echo360.js"
     },
     {
+      "path": "scripts/ubicast.js"
+    },
+    {
       "path": "scripts/html5.js"
     },
     {
